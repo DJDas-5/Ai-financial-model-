@@ -1,10 +1,10 @@
-# 📊 AI Financial Assistant
+# AI Financial Assistant
 
 An AI-powered financial analysis assistant that uses **Retrieval-Augmented Generation (RAG)**, **Google Gemini API**, **FAISS**, **Role-Based Access Control (RBAC)**, and **Gradio** to answer natural-language questions from financial reports.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 - 📄 **Financial PDF Ingestion** – Process financial reports in PDF format.
 - 📊 **Financial Table Extraction** – Extract financial tables from reports.
@@ -20,7 +20,7 @@ An AI-powered financial analysis assistant that uses **Retrieval-Augmented Gener
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ```text
                          Financial Report (PDF)
@@ -123,7 +123,7 @@ Extracted Financial Information
 
 ---
 
-## 2. 📊 Financial Data Processing
+## 2. Financial Data Processing
 
 Financial tables are extracted from the report and processed using Pandas.
 
